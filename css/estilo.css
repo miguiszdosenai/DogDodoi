@@ -1,0 +1,210 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    background: #eaf6fb;
+    padding: 20px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: 40px;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: deeppink;
+    font-size: 14px;
+}
+
+.btn {
+    background: #ff2d8b;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 20px;
+    font-size: 13px;
+    display: inline-block;
+}
+
+/* HERO */
+.hero {
+    background: #e6e9f8;
+    padding: 80px 0 60px;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-text h1 {
+    color: #ff2d8b;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    color: #6c6c80;
+    margin-bottom: 25px;
+}
+
+.hero-img {
+    width: 420px;
+    margin-top: 40px;
+}
+
+/* WELCOME */
+.welcome {
+    display: flex;
+    gap: 40px;
+    padding: 60px 0;
+}
+
+.welcome h3 {
+    margin-bottom: 10px;
+}
+
+/* BENEFITS */
+.benefits {
+    background: #f9f9f9;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.benefits h2 {
+    color: #ff2d8b !important; /* ROSA do PDF */
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.benefits p {
+    color: #7a7a8c;
+    font-size: 14px;
+}
+
+.benefits-items {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 40px;
+}
+
+.benefit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.benefit img {
+    background: #eaf6fb;
+    padding: 22px;
+    border-radius: 50%;
+    width: 90px;
+    margin-bottom: 15px;
+}
+
+.benefit h4 {
+    color: #ff2d8b;
+    font-weight: normal;
+    text-align: center;
+    font-size: 15px;
+}
+/* FORM */
+.form-section {
+    padding: 80px 0;
+}
+
+.form-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+.form-img {
+    width: 300px;
+}
+
+form {
+    width: 420px;
+    text-align: center;
+}
+
+form h2 {
+    margin-bottom: 10px;
+}
+
+form p {
+    margin-bottom: 20px;
+    color: cadetblue;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid black;
+    text-align: left;
+}
+
+form button {
+    background: #ff2d8b;
+    color: white;
+    border: none;
+    padding: 14px;
+    width: 100%;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* FOOTER */
+.footer {
+    background: #eaf6fb;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.footer img {
+    height: 40px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 13px;
+    color: #555;
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    z-index: 1000;
+}
+
+.whatsapp-float img {
+    width: 100%;
+}
